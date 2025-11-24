@@ -1,0 +1,6 @@
+chromadb
+python-dotenv
+sentence-transformers
+google-generativeai
+
+requirements.txt — обязательно оставь, чтобы потом можно было восстановить окружение командой pip install -r requirements.txt

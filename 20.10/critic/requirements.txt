@@ -1,0 +1,6 @@
+beautifulsoup4
+selenium
+webdriver-manager
+torch
+transformers
+matplotlib
